@@ -1,0 +1,82 @@
+.hero {
+  position: relative;
+  min-height: 85vh;
+  display: flex;
+  align-items: flex-end;
+  background: #111 center/cover no-repeat;
+  color: #f8f5f0;
+  overflow: hidden;
+}
+
+.videoFrame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.videoFrame iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  transform: scale(1.15);
+  transform-origin: center;
+}
+
+.overlay {
+  position: relative;
+  z-index: 2;
+  padding: 8rem 6vw 6rem;
+  width: 100%;
+  background: linear-gradient(
+    180deg,
+    rgba(17, 17, 17, 0.05) 0%,
+    rgba(17, 17, 17, 0.65) 70%,
+    rgba(17, 17, 17, 0.9) 100%
+  );
+}
+
+.text {
+  max-width: 820px;
+}
+
+.title {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  font-size: clamp(3rem, 9vw, 9rem);
+  line-height: 0.95;
+  letter-spacing: 0.08em;
+  margin-bottom: 1.2rem;
+}
+
+.title span {
+  display: block;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  max-width: 520px;
+  margin-bottom: 2rem;
+}
+
+.cta {
+  display: inline-block;
+  border: 1px solid #f8f5f0;
+  padding: 0.85rem 1.8rem;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  transition: background 160ms ease, color 160ms ease;
+}
+
+.cta:hover {
+  background: #f8f5f0;
+  color: #111;
+}
+
+@media (max-width: 800px) {
+  .overlay {
+    padding: 6rem 6vw 4rem;
+  }
+}

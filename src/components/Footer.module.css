@@ -1,0 +1,27 @@
+.footer {
+  padding: 4rem 6vw 3rem;
+  border-top: 1px solid rgba(17, 17, 17, 0.1);
+  background: #f2eee8;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.line {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.copy {
+  opacity: 0.6;
+}
+
+@media (max-width: 700px) {
+  .line {
+    flex-direction: column;
+  }
+}

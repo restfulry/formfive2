@@ -1,0 +1,47 @@
+.wrapper {
+  background: #111;
+  color: #f8f5f0;
+  padding: 5rem 4rem;
+  border-radius: 30px;
+  text-align: left;
+}
+
+.title {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: clamp(2.6rem, 6vw, 5rem);
+  line-height: 0.95;
+  margin-bottom: 1.5rem;
+}
+
+.title span {
+  display: block;
+}
+
+.body {
+  max-width: 520px;
+  margin-bottom: 2rem;
+  font-size: 1.05rem;
+}
+
+.cta {
+  display: inline-block;
+  border: 1px solid #f8f5f0;
+  padding: 0.85rem 1.8rem;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  transition: background 160ms ease, color 160ms ease;
+}
+
+.cta:hover {
+  background: #f8f5f0;
+  color: #111;
+}
+
+@media (max-width: 700px) {
+  .wrapper {
+    padding: 3rem 2rem;
+  }
+}

@@ -1,0 +1,44 @@
+.form {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 620px;
+}
+
+.field {
+  display: grid;
+  gap: 0.5rem;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+}
+
+.field input,
+.field textarea {
+  border: 1px solid rgba(17, 17, 17, 0.2);
+  padding: 0.9rem 1rem;
+  font-size: 1rem;
+  background: #f8f5f0;
+  font-family: inherit;
+}
+
+.field textarea {
+  resize: vertical;
+}
+
+.submit {
+  border: 1px solid #111;
+  background: #111;
+  color: #f8f5f0;
+  padding: 0.9rem 1.8rem;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  width: fit-content;
+  cursor: pointer;
+  transition: background 160ms ease, color 160ms ease;
+}
+
+.submit:hover {
+  background: transparent;
+  color: #111;
+}
